@@ -937,13 +937,13 @@
         "_sProfileUrl": "https://gamebanana.com/members/2212157"
       },
       "_idRow": 25252,
-      "_nLikeCount": 21,
-      "_nPostCount": 5,
+      "_nLikeCount": 29,
+      "_nPostCount": 9,
       "_sDescription": "THE IMPOSSIBLE NOW POSSIBLE",
       "_sInitialVisibility": "show",
       "_sModelName": "Tool",
       "_sName": "PERFECTLY TUNED PICO CHROMATIC (NO AI)",
-      "_sPeriod": "today",
+      "_sPeriod": "week",
       "_sProfileUrl": "https://gamebanana.com/tools/25252"
     },
     "309789": {
@@ -1101,7 +1101,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/1944177"
       },
       "_idRow": 650004,
-      "_nLikeCount": 600,
+      "_nLikeCount": 601,
       "_nPostCount": 469,
       "_sDescription": "Don't Blink, ya might miss me!",
       "_sInitialVisibility": "show",
@@ -1134,7 +1134,7 @@
       },
       "_idRow": 652786,
       "_nLikeCount": 608,
-      "_nPostCount": 349,
+      "_nPostCount": 348,
       "_sDescription": "Think you've got what it takes?",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -1167,7 +1167,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/64134dc456709.png"
       },
       "_idRow": 653229,
-      "_nLikeCount": 439,
+      "_nLikeCount": 440,
       "_nPostCount": 355,
       "_sDescription": "Old Funkin' Content at Your Service!",
       "_sInitialVisibility": "show",
@@ -3216,8 +3216,8 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6ae5c8c95c91d.png"
       },
       "_idRow": 734431,
-      "_nLikeCount": 219,
-      "_nPostCount": 89,
+      "_nLikeCount": 220,
+      "_nPostCount": 90,
       "_sDescription": "VAMP!",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -4861,7 +4861,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/636feebde694a.png"
       },
       "_idRow": 739836,
-      "_nLikeCount": 133,
+      "_nLikeCount": 134,
       "_nPostCount": 39,
       "_sDescription": "Funkin' in the Deep Blue Sea!",
       "_sInitialVisibility": "show",
@@ -6979,8 +6979,8 @@
         "_sProfileUrl": "https://gamebanana.com/members/6218575"
       },
       "_idRow": 749192,
-      "_nLikeCount": 45,
-      "_nPostCount": 16,
+      "_nLikeCount": 48,
+      "_nPostCount": 17,
       "_sDescription": "juega mi mod",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -7268,8 +7268,8 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6ae821eec6e95.png"
       },
       "_idRow": 750864,
-      "_nLikeCount": 119,
-      "_nPostCount": 32,
+      "_nLikeCount": 129,
+      "_nPostCount": 36,
       "_sDescription": "ONE LAST PSYCHICAL CHALLENGE!",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -7588,14 +7588,77 @@
         "_sProfileUrl": "https://gamebanana.com/members/5344368"
       },
       "_idRow": 752229,
-      "_nLikeCount": 4,
-      "_nPostCount": 1,
+      "_nLikeCount": 15,
+      "_nPostCount": 9,
       "_sDescription": "This is from LuaSlice, but softcoded for V-slice",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
       "_sName": "Weekend 1 Puddles",
       "_sPeriod": "today",
       "_sProfileUrl": "https://gamebanana.com/mods/752229"
+    },
+    "752479": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b16a64d0d8dc_800.webp",
+          "_sFile220": "sgi_feature_image_6b16a64d0d8dc_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/69a336265b2e0.png",
+        "_sName": "Mod Folders",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/43771"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 2018436,
+        "_sAvatarUrl": "https://images.gamebanana.com/img/av/69c1293130c38.jpg",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/2018436",
+        "_sName": "TexRat",
+        "_sProfileUrl": "https://gamebanana.com/members/2018436",
+        "_sUpicUrl": "https://images.gamebanana.com/img/upic/6939274b34650.png"
+      },
+      "_idRow": 752479,
+      "_nLikeCount": 4,
+      "_sDescription": "Love Live!",
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "Love Live! [V-Slice Port]",
+      "_sPeriod": "today",
+      "_sProfileUrl": "https://gamebanana.com/mods/752479"
+    },
+    "752649": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b1710f36f55d_800.webp",
+          "_sFile220": "sgi_feature_image_6b1710f36f55d_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/69a336265b2e0.png",
+        "_sName": "Mod Folders",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/43771"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 4720628,
+        "_sAvatarUrl": "https://images.gamebanana.com/img/av/6ad37a18ad4d1.png",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/4720628",
+        "_sName": "angelix_456",
+        "_sProfileUrl": "https://gamebanana.com/members/4720628",
+        "_sUpicUrl": "https://images.gamebanana.com/img/upic/6ad547c991590.png"
+      },
+      "_idRow": 752649,
+      "_nLikeCount": 3,
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "Roses are red - fanchart",
+      "_sPeriod": "today",
+      "_sProfileUrl": "https://gamebanana.com/mods/752649"
     }
   }
 }
