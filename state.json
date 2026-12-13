@@ -212,7 +212,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/2395431"
       },
       "_idRow": 105463,
-      "_nLikeCount": 62,
+      "_nLikeCount": 63,
       "_nPostCount": 22,
       "_sDescription": "Who lives in a pineapple under the sea?",
       "_sInitialVisibility": "show",
@@ -1169,7 +1169,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/61169f228bd2d.gif"
       },
       "_idRow": 309789,
-      "_nLikeCount": 2839,
+      "_nLikeCount": 2840,
       "_nPostCount": 4479,
       "_sDescription": "A Developer-friendly FNF Engine",
       "_sInitialVisibility": "show",
@@ -1331,8 +1331,8 @@
         "_sProfileUrl": "https://gamebanana.com/members/1910036"
       },
       "_idRow": 652786,
-      "_nLikeCount": 616,
-      "_nPostCount": 352,
+      "_nLikeCount": 617,
+      "_nPostCount": 353,
       "_sDescription": "Think you've got what it takes?",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -1366,7 +1366,7 @@
       },
       "_idRow": 653229,
       "_nLikeCount": 441,
-      "_nPostCount": 355,
+      "_nPostCount": 356,
       "_sDescription": "Old Funkin' Content at Your Service!",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -1558,7 +1558,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/5724867"
       },
       "_idRow": 700143,
-      "_nLikeCount": 229,
+      "_nLikeCount": 230,
       "_nPostCount": 150,
       "_sDescription": "He's very green!",
       "_sInitialVisibility": "show",
@@ -1682,7 +1682,7 @@
       },
       "_aSubmitter": {
         "_bHasRipe": false,
-        "_bIsOnline": false,
+        "_bIsOnline": true,
         "_idRow": 2137542,
         "_sAvatarUrl": "https://images.gamebanana.com/img/av/6492644aa0dff.png",
         "_sHdAvatarUrl": "https://images.gamebanana.com/img/av/649265b41d953.png",
@@ -3414,7 +3414,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6ae5c8c95c91d.png"
       },
       "_idRow": 734431,
-      "_nLikeCount": 224,
+      "_nLikeCount": 225,
       "_nPostCount": 100,
       "_sDescription": "VAMP!",
       "_sInitialVisibility": "show",
@@ -7466,7 +7466,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6ae821eec6e95.png"
       },
       "_idRow": 750864,
-      "_nLikeCount": 161,
+      "_nLikeCount": 163,
       "_nPostCount": 48,
       "_sDescription": "ONE LAST PSYCHICAL CHALLENGE!",
       "_sInitialVisibility": "show",
@@ -7786,7 +7786,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/5344368"
       },
       "_idRow": 752229,
-      "_nLikeCount": 20,
+      "_nLikeCount": 21,
       "_nPostCount": 13,
       "_sDescription": "This is from LuaSlice, but softcoded for V-slice",
       "_sInitialVisibility": "show",
@@ -8016,7 +8016,7 @@
       },
       "_aSubmitter": {
         "_bHasRipe": false,
-        "_bIsOnline": false,
+        "_bIsOnline": true,
         "_idRow": 2023206,
         "_sAvatarUrl": "https://images.gamebanana.com/img/av/645455e00eab4.png",
         "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/2023206",
@@ -8024,8 +8024,8 @@
         "_sProfileUrl": "https://gamebanana.com/members/2023206"
       },
       "_idRow": 753725,
-      "_nLikeCount": 16,
-      "_nPostCount": 2,
+      "_nLikeCount": 42,
+      "_nPostCount": 5,
       "_sDescription": "hats off to you!",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -8332,6 +8332,38 @@
       "_sPeriod": "today",
       "_sProfileUrl": "https://gamebanana.com/mods/755134"
     },
+    "756117": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b1dfc77a32e0_800.webp",
+          "_sFile220": "sgi_feature_image_6b1dfc77a32e0_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/69a336265b2e0.png",
+        "_sName": "Mod Folders",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/43771"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 6267593,
+        "_sAvatarUrl": "https://images.gamebanana.com/static/img/defaults/avatar.gif",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/6267593",
+        "_sName": "Funnyfunker11",
+        "_sProfileUrl": "https://gamebanana.com/members/6267593"
+      },
+      "_idRow": 756117,
+      "_nLikeCount": 33,
+      "_nPostCount": 9,
+      "_sDescription": "V.S Marnie Full Week",
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "FRIDAY NIGHT FUNKIN'-MARNIE'S MIDNIGHT MASH",
+      "_sPeriod": "week",
+      "_sProfileUrl": "https://gamebanana.com/mods/756117"
+    },
     "756186": {
       "_aPreviewContent": {
         "screenshot": {
@@ -8357,14 +8389,78 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6045b2c256ff7.png"
       },
       "_idRow": 756186,
-      "_nLikeCount": 11,
-      "_nPostCount": 1,
+      "_nLikeCount": 49,
+      "_nPostCount": 8,
       "_sDescription": "Conquer Yourself",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
       "_sName": "EVIL B01-K1LL3R",
       "_sPeriod": "today",
       "_sProfileUrl": "https://gamebanana.com/mods/756186"
+    },
+    "756393": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b1eaf9642bc9_800.webp",
+          "_sFile220": "sgi_feature_image_6b1eaf9642bc9_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/69a336265b2e0.png",
+        "_sName": "Mod Folders",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/43771"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 2876068,
+        "_sAvatarUrl": "https://images.gamebanana.com/img/av/6b1e7f952b8e3.jpg",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/2876068",
+        "_sName": "SakitheCrab",
+        "_sProfileUrl": "https://gamebanana.com/members/2876068"
+      },
+      "_idRow": 756393,
+      "_nLikeCount": 30,
+      "_nPostCount": 3,
+      "_sDescription": "THE DEVIL’S DIVA",
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "Detour 1 - Vs. Elial",
+      "_sPeriod": "week",
+      "_sProfileUrl": "https://gamebanana.com/mods/756393"
+    },
+    "756401": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b1e822654d05_800.webp",
+          "_sFile220": "sgi_feature_image_6b1e822654d05_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/60382d91c4839.png",
+        "_sName": "Executables",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/3827"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 2211338,
+        "_sAvatarUrl": "https://images.gamebanana.com/img/av/6302a61cdeab7.jpeg",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/2211338",
+        "_sName": "BeefStarchJello",
+        "_sProfileUrl": "https://gamebanana.com/members/2211338"
+      },
+      "_idRow": 756401,
+      "_nLikeCount": 39,
+      "_nPostCount": 6,
+      "_sDescription": "We in Japan, BABY!",
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "SYNTHETICBLU - Hatsune Miku Week",
+      "_sPeriod": "today",
+      "_sProfileUrl": "https://gamebanana.com/mods/756401"
     }
   }
 }
