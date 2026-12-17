@@ -3436,7 +3436,7 @@
       },
       "_aSubmitter": {
         "_bHasRipe": false,
-        "_bIsOnline": true,
+        "_bIsOnline": false,
         "_idRow": 1859265,
         "_sAvatarUrl": "https://images.gamebanana.com/img/av/6863323943791.png",
         "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/1859265",
@@ -7497,7 +7497,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6ae821eec6e95.png"
       },
       "_idRow": 750864,
-      "_nLikeCount": 170,
+      "_nLikeCount": 171,
       "_nPostCount": 53,
       "_sDescription": "ONE LAST PSYCHICAL CHALLENGE!",
       "_sInitialVisibility": "show",
@@ -8420,7 +8420,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6045b2c256ff7.png"
       },
       "_idRow": 756186,
-      "_nLikeCount": 134,
+      "_nLikeCount": 137,
       "_nPostCount": 26,
       "_sDescription": "Conquer Yourself",
       "_sInitialVisibility": "show",
@@ -8518,13 +8518,13 @@
         "_sProfileUrl": "https://gamebanana.com/members/2876068"
       },
       "_idRow": 756393,
-      "_nLikeCount": 76,
-      "_nPostCount": 16,
+      "_nLikeCount": 77,
+      "_nPostCount": 17,
       "_sDescription": "THE DEVIL’S DIVA",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
       "_sName": "Detour 1 - Vs. Elial",
-      "_sPeriod": "week",
+      "_sPeriod": "month",
       "_sProfileUrl": "https://gamebanana.com/mods/756393"
     },
     "756401": {
@@ -8550,7 +8550,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/2211338"
       },
       "_idRow": 756401,
-      "_nLikeCount": 122,
+      "_nLikeCount": 124,
       "_nPostCount": 20,
       "_sDescription": "We in Japan, BABY!",
       "_sInitialVisibility": "show",
@@ -8574,7 +8574,7 @@
       },
       "_aSubmitter": {
         "_bHasRipe": false,
-        "_bIsOnline": false,
+        "_bIsOnline": true,
         "_idRow": 1775057,
         "_sAvatarUrl": "https://images.gamebanana.com/img/av/6727c00c1b0a1.jpeg",
         "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/1775057",
@@ -8582,13 +8582,13 @@
         "_sProfileUrl": "https://gamebanana.com/members/1775057"
       },
       "_idRow": 756858,
-      "_nLikeCount": 232,
-      "_nPostCount": 125,
+      "_nLikeCount": 249,
+      "_nPostCount": 133,
       "_sDescription": "Can You Handle a WeekEND of Whitty?",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
       "_sName": "V.S. Whitty: X-PANSION (Bonus WeekEND Demo)",
-      "_sPeriod": "today",
+      "_sPeriod": "week",
       "_sProfileUrl": "https://gamebanana.com/mods/756858"
     },
     "756960": {
@@ -8809,7 +8809,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/3929533"
       },
       "_idRow": 758036,
-      "_nLikeCount": 13,
+      "_nLikeCount": 14,
       "_nPostCount": 8,
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -8842,8 +8842,8 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/604ec781da0a0.png"
       },
       "_idRow": 758158,
-      "_nLikeCount": 39,
-      "_nPostCount": 23,
+      "_nLikeCount": 53,
+      "_nPostCount": 28,
       "_sDescription": "SINGING MY HEART OUT",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -8874,8 +8874,8 @@
         "_sProfileUrl": "https://gamebanana.com/members/3929533"
       },
       "_idRow": 758287,
-      "_nLikeCount": 16,
-      "_nPostCount": 20,
+      "_nLikeCount": 23,
+      "_nPostCount": 24,
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
       "_sName": "Youtube In FNF!",
