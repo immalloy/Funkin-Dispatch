@@ -8646,7 +8646,7 @@
       },
       "_idRow": 756186,
       "_nLikeCount": 190,
-      "_nPostCount": 71,
+      "_nPostCount": 72,
       "_sDescription": "Conquer Yourself",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -8776,7 +8776,7 @@
       },
       "_idRow": 756401,
       "_nLikeCount": 153,
-      "_nPostCount": 36,
+      "_nPostCount": 37,
       "_sDescription": "We in Japan, BABY!",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
@@ -10274,7 +10274,7 @@
         "_sProfileUrl": "https://gamebanana.com/members/2369571"
       },
       "_idRow": 762782,
-      "_nLikeCount": 149,
+      "_nLikeCount": 150,
       "_nPostCount": 44,
       "_sDescription": "Surrender your life to me, darling. Let's spend eternity together.",
       "_sInitialVisibility": "show",
@@ -10470,7 +10470,7 @@
         "_sUpicUrl": "https://images.gamebanana.com/img/upic/6573d7d7cf7a6.png"
       },
       "_idRow": 763544,
-      "_nLikeCount": 43,
+      "_nLikeCount": 44,
       "_nPostCount": 21,
       "_sDescription": "Merry Christmas!",
       "_sInitialVisibility": "show",
@@ -11105,14 +11105,80 @@
         "_sProfileUrl": "https://gamebanana.com/members/6357657"
       },
       "_idRow": 766823,
-      "_nLikeCount": 20,
-      "_nPostCount": 11,
+      "_nLikeCount": 31,
+      "_nPostCount": 17,
       "_sDescription": "The Day We Went Dark",
       "_sInitialVisibility": "show",
       "_sModelName": "Mod",
       "_sName": "1BSK",
       "_sPeriod": "today",
       "_sProfileUrl": "https://gamebanana.com/mods/766823"
+    },
+    "766991": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b3580d4b61ec_800.webp",
+          "_sFile220": "sgi_feature_image_6b3580d4b61ec_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/60382d91c4839.png",
+        "_sName": "Executables",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/3827"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 6108466,
+        "_sAvatarUrl": "https://images.gamebanana.com/img/av/6ae9cdfec5612.png",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/6108466",
+        "_sName": "nightmarefart67",
+        "_sProfileUrl": "https://gamebanana.com/members/6108466"
+      },
+      "_idRow": 766991,
+      "_nLikeCount": 38,
+      "_nPostCount": 5,
+      "_sDescription": "Always have trust in our god, PA.",
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "FRIDAY NIGHT FUNKIN: IS THAT YOU WEEK 8?",
+      "_sPeriod": "today",
+      "_sProfileUrl": "https://gamebanana.com/mods/766991"
+    },
+    "767115": {
+      "_aPreviewContent": {
+        "screenshot": {
+          "_sBaseUrl": "https://images.gamebanana.com/img/ss/mods",
+          "_sFile": "sgi_feature_image_6b35ad8d148a6_800.webp",
+          "_sFile220": "sgi_feature_image_6b35ad8d148a6_220.webp"
+        }
+      },
+      "_aRootCategory": {
+        "_sIconUrl": "https://images.gamebanana.com/img/ico/ModCategory/69a336265b2e0.png",
+        "_sName": "Mod Folders",
+        "_sProfileUrl": "https://gamebanana.com/mods/cats/43771"
+      },
+      "_aSubmitter": {
+        "_bHasRipe": false,
+        "_bIsOnline": false,
+        "_idRow": 1783246,
+        "_sAvatarUrl": "https://images.gamebanana.com/img/av/692cb6f9ccfd2.png",
+        "_sHdAvatarUrl": "https://images.gamebanana.com/img/av/692cb6dadad69.png",
+        "_sMoreByUrl": "https://gamebanana.com/members/submissions/mods/1783246",
+        "_sName": "SPG64",
+        "_sProfileUrl": "https://gamebanana.com/members/1783246",
+        "_sUpicUrl": "https://images.gamebanana.com/img/upic/64134dc456709.png"
+      },
+      "_idRow": 767115,
+      "_nLikeCount": 13,
+      "_nPostCount": 10,
+      "_sDescription": "SO WE DECIDED, JUST RELEASE IT!!",
+      "_sInitialVisibility": "show",
+      "_sModelName": "Mod",
+      "_sName": "FNF WEEK 8: THE STORY CONTINUES...",
+      "_sPeriod": "today",
+      "_sProfileUrl": "https://gamebanana.com/mods/767115"
     }
   }
 }
